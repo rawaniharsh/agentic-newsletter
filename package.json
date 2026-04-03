@@ -1,0 +1,21 @@
+{
+  "name": "agentic-ai",
+  "version": "1.0.0",
+  "description": "Agentic AI Autonomous Research & Newsletter System",
+  "main": "backend/src/index.js",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "agents": "cd agents && python -m src.main",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "seed": "cd backend && node ../scripts/seedDatabase.js",
+    "scheduler": "node scripts/scheduler.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
